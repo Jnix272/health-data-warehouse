@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: ghed
+    schema: rawdata
+    tables:
+      - name: raw_ghed_expenditure
+        description: "Raw GHED health expenditure data loaded from GHED_cleaned_selected.csv."
